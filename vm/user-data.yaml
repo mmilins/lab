@@ -1,0 +1,20 @@
+#cloud-config
+users:
+  - name: maks
+    groups: [sudo]
+    shell: /bin/bash
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    ssh_authorized_keys:
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAMeCj9KLzbrUw+NS98UJmt/88OsnRMDTyFQ+AgLsAWc lab
+package_update: true
+packages:
+  - sysstat
+  - stress-ng
+  - strace
+  - htop
+  - vim
+  - tmux
+  - net-tools
+  - dnsutils
+  - tcpdump
+  - linux-tools-generic
